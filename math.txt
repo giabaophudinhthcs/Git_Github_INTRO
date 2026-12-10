@@ -4,5 +4,5 @@ discrete math
 - recurrence
 
 linear algebra
-- matrix
-- vector
+
+calculus
