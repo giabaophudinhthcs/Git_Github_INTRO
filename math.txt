@@ -1,4 +1,7 @@
 discrete math
+- relationship
+- boolean algebra
+- recurrence
 
 linear algebra
 
