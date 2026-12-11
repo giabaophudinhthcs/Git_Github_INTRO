@@ -6,3 +6,5 @@ discrete math
 linear algebra
 
 calculus
+
+number theory
