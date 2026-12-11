@@ -8,3 +8,4 @@ linear algebra
 calculus
 
 number theory
+2x + 5y = 3
